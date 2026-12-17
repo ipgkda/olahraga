@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Sistem Pemarkahan MPU3411 — Olahraga",
+  "short_name": "MPU3411",
+  "description": "Sistem Pemarkahan Kokurikulum Olahraga (Trek & Padang) IPG Kampus Darulaman.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0f766e",
+  "background_color": "#f1f5f9",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
